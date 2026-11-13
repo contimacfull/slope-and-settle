@@ -4,4 +4,4 @@ Legal pages (privacy policy, terms of use, support, third-party notices) for the
 
 Published with GitHub Pages: https://contimacfull.github.io/slope-and-settle/
 
-Contact: OADsupport@gmail.com
+Contact: oadSupport (at) gmail.com
